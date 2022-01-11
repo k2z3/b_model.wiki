@@ -26,7 +26,7 @@
 [}b.hier.export.script](}b.hier.export.script)  
 [}b.hier.import](}b.hier.import)  
 [}b.hier.leaves.orphan.check](}b.hier.leaves.orphan.check)  
-~~[}b.hier.leaves.sync](}b.hier.leaves.sync)  ~~
+[~~}b.hier.leaves.sync~~](}b.hier.leaves.sync)  
 [}b.hier.unwind](}b.hier.unwind)  
 # Кубы
 [}b.cube.clone](}b.cube.clone)  
