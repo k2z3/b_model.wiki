@@ -1,0 +1,11 @@
+Наборы процессов, которые можно использовать изолированно:
+
+**Копирование внутри куба**
+* }b.cube.data.clear
+* **}b.cube.data.copy**
+* }b.cube.data.export
+* }b.cube.view.create
+* }b.dim.attr.create
+* }b.hier.sub.create
+* }b.hier.sub.create.bymdx
+* }b.hier.sub.exclude
