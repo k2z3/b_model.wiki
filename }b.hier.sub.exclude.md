@@ -24,5 +24,5 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}b.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
   
