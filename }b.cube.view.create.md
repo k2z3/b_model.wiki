@@ -36,7 +36,7 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
-  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  |[`}b.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}b.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   

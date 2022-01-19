@@ -48,10 +48,10 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
-  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
-  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
-  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  |[`}b.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
+  |[`}b.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}b.cube.data.export`](}bedrock.cube.data.export)|Y|N|
+  |[`}b.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}b.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   
