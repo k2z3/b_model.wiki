@@ -2,7 +2,7 @@
 
 **Копирование внутри куба**
 * [`}b.cube.data.clear         `](}b.cube.data.clear      )
-* [`**}b.cube.data.copy**      `](}b.cube.data.copy       )
+* [`}b.cube.data.copy          `](}b.cube.data.copy       )
 * [`}b.cube.data.export        `](}b.cube.data.export     )
 * [`}b.cube.view.create        `](}b.cube.view.create     )
 * [`}b.dim.attr.create         `](}b.dim.attr.create      )
