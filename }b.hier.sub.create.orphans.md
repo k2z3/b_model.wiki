@@ -19,5 +19,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.orphans', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pHier', '', 'pTemp', 1
+	);
 ```
