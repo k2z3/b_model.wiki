@@ -26,5 +26,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.bymdx', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pMDXExpr', '',
+    	'pConvertToStatic', 1, 'pTemp', 1
+	);
 ```
