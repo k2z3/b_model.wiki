@@ -18,5 +18,5 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.refresh', 'pLogOutput', pLogOutput, 'pStrictErrorHandling', pStrictErrorHandling );
 ```
