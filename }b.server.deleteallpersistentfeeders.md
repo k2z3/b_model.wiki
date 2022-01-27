@@ -19,5 +19,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.deleteallpersistentfeeders', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pRun', 'Y'
+	);
 ```
