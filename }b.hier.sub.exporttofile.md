@@ -27,5 +27,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.exporttofile', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pTgtDir', '', 'pTgtFile', '',
+    	'pTitleRecord', 1, 'pDelim', ',', 'pQuote', '"'
+	);
 ```
