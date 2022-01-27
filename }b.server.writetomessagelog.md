@@ -10,3 +10,10 @@
    |`pMessage`|S||ОБЯЗАТЕЛЬНО: сообщение для отображения в журнале сообщений сервера TM1|
    ## Полные зависимости процесса
 Процесс не имеет никаких зависимостей.
+## Сниппет
+```
+    ExecuteProcess( '}b.server.writetomessagelog', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pLevel', '', 'pMessage', ''
+    );
+```
