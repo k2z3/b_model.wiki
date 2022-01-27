@@ -54,3 +54,8 @@
   |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
   |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
   
+
+##Сниппет
+```
+
+```

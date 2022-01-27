@@ -20,3 +20,8 @@
 |Процесс|ExecuteProcess|RunProcess|
    |---|:-:|:-:|
    |[`}b.server.savedataall`](}b.server.savedataall)|Y|N|
+
+##Сниппет
+```
+
+```

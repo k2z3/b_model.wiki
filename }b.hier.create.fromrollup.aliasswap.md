@@ -45,3 +45,8 @@
   |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
   |[`}b.cube.data.export`](}b.cube.data.export)|Y|N|
   |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
+
+##Сниппет
+```
+
+```
