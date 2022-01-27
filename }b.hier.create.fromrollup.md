@@ -28,7 +28,7 @@
   |`pRemove`|N|`0`|НЕОБЯЗАТЕЛЬНО: удалить элементы cons из исходного кода? (1 = Да, 0 = Нет)|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
   |[`}b.hier.create.fromsubset`](}b.hier.create.fromsubset)|Y|N|

@@ -30,7 +30,7 @@
   |`pTemp`|N|`1`|НЕОБЯЗАТЕЛЬНО: использовать временные объекты? (логическое значение 1=Истина)|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
   |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|

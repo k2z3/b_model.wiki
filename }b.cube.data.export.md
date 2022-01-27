@@ -47,7 +47,7 @@
   |`pSubN`|N|`0`|НЕОБЯЗАТЕЛЬНО: Создайте подмножество уровня N для всех размеров, не упомянутых в pFilter|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
   |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|

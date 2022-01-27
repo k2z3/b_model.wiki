@@ -16,7 +16,7 @@
    |`pTemp`|N|`1`|Использовать временные объекты для представлений и подмножеств?|
    ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
    |---|:-:|:-:|
    |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
    |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|

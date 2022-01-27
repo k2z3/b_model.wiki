@@ -34,7 +34,7 @@
   |`pSubN`|N|`0`|НЕОБЯЗАТЕЛЬНО: Создайте подмножество уровня N для всех размеров, не упомянутых в pFilter|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
   |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|

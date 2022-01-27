@@ -29,7 +29,7 @@
   |`pAliasSwap`|S||ОБЯЗАТЕЛЬНО: Имя атрибута с именами, которые нужно поменять местами|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
   |[`}b.hier.create.fromsubset`](}b.hier.create.fromsubset)|Y|N|

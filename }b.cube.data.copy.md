@@ -46,7 +46,7 @@
   |`pThreadMode`|N|`0`|НЕ ИСПОЛЬЗУЙТЕ: Только внутренний параметр, пожалуйста, не используйте|
   ## Полные зависимости процесса
   
-|Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
+|Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
   |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
