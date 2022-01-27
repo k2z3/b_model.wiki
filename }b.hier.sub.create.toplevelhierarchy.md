@@ -17,5 +17,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.toplevelhierarchy', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pConvertToStatic', 1, 'pAlias', '', 'pTemp', 1
+	);
 ```
