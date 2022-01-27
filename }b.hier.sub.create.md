@@ -38,5 +38,13 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pConsol', '*', 'pAttr', '', 'pAttrValue', '',
+    	'pLevelFrom', 0, 'pLevelTo', 999,
+    	'pExclusions', '', 'pDelim', '&',
+    	'pAddToSubset', 0, 'pAlias', '',
+    	'pTemp', 1
+	);
 ```
