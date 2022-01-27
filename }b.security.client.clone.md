@@ -25,8 +25,3 @@
 |Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.security.client.create`](}b.security.client.create)|Y|N|
-
-##Сниппет
-```
-
-```

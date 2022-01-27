@@ -28,8 +28,3 @@
 |Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.unwind`](}b.hier.unwind)|Y|N|
-
-##Сниппет
-```
-
-```

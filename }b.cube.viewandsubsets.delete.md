@@ -30,8 +30,3 @@
 |Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.delete`](}b.hier.sub.delete)|Y|N|
-
-##Сниппет
-```
-
-```
