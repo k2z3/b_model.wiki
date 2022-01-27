@@ -22,5 +22,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.group.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pGroup', '', 'pAlias', '', 'pDelim', '&'
+	);
 ```
