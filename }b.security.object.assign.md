@@ -32,5 +32,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.object.assign', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pGroup', '', 'pObjectType', '', 'pObject', '',
+    	'pSecurityLevel', '', 'pSecurityRefresh', 'No', 'pDelim', '&'
+	);
 ```
