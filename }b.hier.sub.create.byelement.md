@@ -30,5 +30,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.byelement', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pEle', '', 'pDelim', '&',
+    	'pAddToSubset', 0, 'pAlias', '', 'pTemp', 1
+	);
 ```
