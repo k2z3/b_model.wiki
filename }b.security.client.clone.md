@@ -28,5 +28,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.client.clone', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcClient', '', 'pTgtClient', '',
+    	'pMode', 'REPLACE', 'pDelim', '&'
+	);
 ```
