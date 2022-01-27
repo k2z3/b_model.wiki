@@ -20,5 +20,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.dir.listcontents', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pSrcDir', ''
+	);
 ```
