@@ -23,5 +23,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.dir.backup', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDir', '.', 'pTgtDir', '','pExcludeFilter', '.cub & .dim', 'pDelim', '&', 'pSubDirCopy ', 1, 'pRobocopy ', 1
+    );
 ```
