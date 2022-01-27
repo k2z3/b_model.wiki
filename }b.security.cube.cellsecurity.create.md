@@ -22,5 +22,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.cube.cellsecurity.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pCube', '', 'pDim', ''
+	);
 ```
