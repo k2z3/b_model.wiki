@@ -22,5 +22,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.bylevel', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '',
+    	'pSort', 0, 'pConvertStatic', 1,
+    	'pAlias', '', 'pTemp', 1
+	);
 ```
