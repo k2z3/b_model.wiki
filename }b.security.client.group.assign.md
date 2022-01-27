@@ -31,5 +31,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.client.group.assign', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pClient', '', 'pGroup', '',
+    	'pDelim','&', 'pAddOrRemove', 'Add', 'pSecurityRefresh', 'Yes'
+	);
 ```
