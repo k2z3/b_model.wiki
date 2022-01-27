@@ -22,5 +22,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.client.password.reset', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pClient', '', 'pPassword', '', 'pDelim', '&'
+	);
 ```
