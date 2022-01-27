@@ -50,5 +50,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pDelim', '&', 'pMode', 0
+	);
 ```
