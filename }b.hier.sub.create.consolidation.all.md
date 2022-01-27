@@ -32,5 +32,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.consolidation.all', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '', 'pConsol', '',
+    	'pAddToSubset', 0, 'pExclusions', '',
+    	'pDelim', '&', 'pAlias', '', 'pTemp', 1
+	);
 ```
