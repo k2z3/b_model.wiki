@@ -30,5 +30,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.consolidation.leaf', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '', 'pConsol', '',
+    	'pAddToSubset', 0, 'pExclusions', '',
+    	'pDelim', '&', 'pAlias', '', 'pTemp', 1
+	);
 ```
