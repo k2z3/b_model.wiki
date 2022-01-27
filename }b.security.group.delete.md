@@ -23,5 +23,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.group.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pGroup', '', 'pDelim', '&'
+	);
 ```
