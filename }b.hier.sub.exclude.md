@@ -29,5 +29,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.exclude', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pExclusions', '', 'pDelim', '&', 'pTemp', 1
+	);
 ```
