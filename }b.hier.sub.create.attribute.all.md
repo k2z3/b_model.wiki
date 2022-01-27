@@ -32,5 +32,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.create.attribute.all', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pSub', '',
+    	'pAttr', '', 'pAttrValue', '',
+    	'pAddToSubset', 0, 'pExclusions', '',
+    	'pDelim', '&', 'pAlias', '', 'pTemp', 1
+	);
 ```
