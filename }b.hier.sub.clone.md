@@ -25,5 +25,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.sub.clone', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pSrcHier', '', 'pSrcSub', '',
+    	'pTgtDim', '', 'pTgtHier', '', 'pTgtSub', '',
+    	'pTemp', 1
+	);
 ```
