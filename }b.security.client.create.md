@@ -24,5 +24,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.client.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pClient', '', 'pAlias', '', 'pPassword', '', 'pDelim', '&' 
+	);
 ```
