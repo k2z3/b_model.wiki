@@ -12,5 +12,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.wait', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pWaitSec', 0
+	);
 ```
