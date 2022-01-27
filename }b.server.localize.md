@@ -16,5 +16,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.localize', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pCube', '', 'pDelim', '&', 'pSub', 0
+    );
 ```
