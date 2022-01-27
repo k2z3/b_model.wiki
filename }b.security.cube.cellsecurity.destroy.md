@@ -21,5 +21,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.security.cube.cellsecurity.destroy', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pCube', '', 'pDelim', '&'
+	);
 ```
