@@ -30,5 +30,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.util.string.validate', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pInputString', '', 'pUndesirableFileSystem', '/|\>"<:?*', 'pUndesirable1st', Char(39) | '+-[]@!{}%',
+	    'pChanges', '\,B Slash&/,F Slash&|, &-,Minus&+,Plus&>,greater than&<,less than',
+	    'pReplaceIfNotFound', '_',
+	    'pDelim', '&', 'pSeperator', ',', 'pMode', 3 
+	);
 ```
