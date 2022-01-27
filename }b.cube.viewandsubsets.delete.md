@@ -29,4 +29,4 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.hier.sub.delete`](}bedrock.hier.sub.delete)|Y|N|
+  |[`}b.hier.sub.delete`](}b.hier.sub.delete)|Y|N|

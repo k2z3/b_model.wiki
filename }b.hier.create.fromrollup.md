@@ -30,13 +30,13 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
-  |[`}bedrock.hier.create.fromsubset`](}bedrock.hier.create.fromsubset)|Y|N|
-  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
-  |[`}bedrock.hier.emptyconsols.delete`](}bedrock.hier.emptyconsols.delete)|Y|N|
-  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.cube.data.copy`](}bedrock.cube.data.copy)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
-  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
+  |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
+  |[`}b.hier.create.fromsubset`](}b.hier.create.fromsubset)|Y|N|
+  |[`}b.hier.unwind`](}b.hier.unwind)|Y|N|
+  |[`}b.hier.emptyconsols.delete`](}b.hier.emptyconsols.delete)|Y|N|
+  |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
+  |[`}b.cube.data.copy`](}b.cube.data.copy)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
+  |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
+  |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
+  |[`}b.cube.data.export`](}b.cube.data.export)|Y|N|

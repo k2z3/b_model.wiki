@@ -23,5 +23,5 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
-  |[`}bedrock.hier.clone`](}bedrock.hier.clone)|Y|N|
+  |[`}b.hier.unwind`](}b.hier.unwind)|Y|N|
+  |[`}b.hier.clone`](}b.hier.clone)|Y|N|

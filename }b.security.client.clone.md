@@ -24,4 +24,4 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.security.client.create`](}bedrock.security.client.create)|Y|N|
+  |[`}b.security.client.create`](}b.security.client.create)|Y|N|

@@ -27,15 +27,15 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.cube.rule.manage`](}bedrock.cube.rule.manage)|Y|N|
-  |[`}bedrock.cube.clone`](}bedrock.cube.clone)|Y|N|
-  |[`}bedrock.cube.create`](}bedrock.cube.create)|Y|N|
-  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|N|
-  |[`}bedrock.cube.delete`](}bedrock.cube.delete)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
-  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
-  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
-  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
-  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}b.cube.rule.manage`](}b.cube.rule.manage)|Y|N|
+  |[`}b.cube.clone`](}b.cube.clone)|Y|N|
+  |[`}b.cube.create`](}b.cube.create)|Y|N|
+  |[`}b.cube.data.copy.intercube`](}b.cube.data.copy.intercube)|Y|N|
+  |[`}b.cube.delete`](}b.cube.delete)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
+  |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
+  |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
+  |[`}b.cube.data.export`](}b.cube.data.export)|Y|N|
+  |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
+  |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
   

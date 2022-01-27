@@ -19,4 +19,4 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
    |---|:-:|:-:|
-   |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
+   |[`}b.server.savedataall`](}b.server.savedataall)|Y|N|

@@ -13,7 +13,7 @@
  * Если целевой куб (`pTgtCube`) уже существует в модели, процесс завершится без каких-либо действий.
  * Если целевой куб остается пустым или совпадает с исходным кубом, клонированный куб унаследует имя исходного куба с добавлением «_Clone».
  * Если данные исходного куба нужно скопировать только частично, то необходимо ввести параметр `pFilter`, в противном случае все остальные параметры можно оставить как есть.
- * В продуктивных системах этот процесс может быть вызван внутри другими процессами (}bedrock.cube.data.copy, }bedrock.cube.data.copy.intercube) при копировании данных через промежуточный клонированный куб.
+ * В продуктивных системах этот процесс может быть вызван внутри другими процессами (}b.cube.data.copy, }b.cube.data.copy.intercube) при копировании данных через промежуточный клонированный куб.
 ## Параметры процесса
   
 |Параметр|Тип данных|По умолчанию|Текст подсказки|
@@ -34,12 +34,12 @@
   
 |Процесс|ВыполнитьПроцесс|ВыполнитьПроцесс|
   |---|:-:|:-:|
-  |[`}bedrock.cube.create`](}bedrock.cube.create)|Y|N|
-  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|N|
-  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
-  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
-  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
-  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  |[`}b.cube.create`](}b.cube.create)|Y|N|
+  |[`}b.cube.data.copy.intercube`](}b.cube.data.copy.intercube)|Y|N|
+  |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
+  |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
+  |[`}b.cube.data.export`](}b.cube.data.export)|Y|N|
+  |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
+  |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
+  |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
   
