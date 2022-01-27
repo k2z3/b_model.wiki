@@ -37,3 +37,7 @@
   |---|:-:|:-:|
   |[`}b.hier.unwind`](}b.hier.unwind)|Y|N|
   |[`}b.hier.create`](}b.hier.create)|Y|N|
+##Сниппет
+```
+
+```
