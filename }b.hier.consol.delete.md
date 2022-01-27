@@ -25,7 +25,3 @@
 |Процесс|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
-##Сниппет
-```
-
-```

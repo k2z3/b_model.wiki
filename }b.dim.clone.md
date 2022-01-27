@@ -25,7 +25,3 @@
   |---|:-:|:-:|
   |[`}b.hier.unwind`](}b.hier.unwind)|Y|N|
   |[`}b.hier.clone`](}b.hier.clone)|Y|N|
-##Сниппет
-```
-
-```

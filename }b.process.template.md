@@ -23,7 +23,3 @@
    |[`}b.hier.sub.create`](}b.hier.sub.create)|Y|N|
    |[`}b.hier.sub.exclude`](}b.hier.sub.exclude)|Y|N|
    |[`}b.hier.sub.create.bymdx`](}b.hier.sub.create.bymdx)|Y|N|
-##Сниппет
-```
-
-```

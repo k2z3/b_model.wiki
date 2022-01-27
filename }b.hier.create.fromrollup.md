@@ -40,7 +40,3 @@
   |[`}b.cube.data.clear`](}b.cube.data.clear)|Y|N|
   |[`}b.cube.view.create`](}b.cube.view.create)|Y|N|
   |[`}b.cube.data.export`](}b.cube.data.export)|Y|N|
-##Сниппет
-```
-
-```
