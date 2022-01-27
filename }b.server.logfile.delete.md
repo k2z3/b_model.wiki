@@ -25,5 +25,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.server.logfile.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pTgtDir', '',
+    	'pLogDays', 7, 'pErrorDays', 21, 'pBedrockDays', 7, 'pCSVDays', 7
+    );
 ```
