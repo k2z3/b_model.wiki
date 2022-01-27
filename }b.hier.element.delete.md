@@ -9,9 +9,9 @@
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||REQUIRED: dimension name, accepts wildcards (if = *, then all the dimensions)|
-  |`pHier`|String||OPTIONAL: hierarchy name (if blank then same named hierarchy as dimension is assumed), accepts wildcards (if = *, then all hierarchies)|
-  |`pEle`|String||OPTIONAL: filter on elements (delimiter separated list of elements, accepts wildcards (if = *, then all the elements in hierarchy get deleted))|
-  |`pDelim`|String|`&`|OPTIONAL: delimiter character for element list (default value if blank = '&')|
+  |`pDim`|S||REQUIRED: dimension name, accepts wildcards (if = *, then all the dimensions)|
+  |`pHier`|S||OPTIONAL: hierarchy name (if blank then same named hierarchy as dimension is assumed), accepts wildcards (if = *, then all hierarchies)|
+  |`pEle`|S||OPTIONAL: filter on elements (delimiter separated list of elements, accepts wildcards (if = *, then all the elements in hierarchy get deleted))|
+  |`pDelim`|S|`&`|OPTIONAL: delimiter character for element list (default value if blank = '&')|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
