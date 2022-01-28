@@ -22,5 +22,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pHier', '', 'pDelim', '&'
+	);
 ```
