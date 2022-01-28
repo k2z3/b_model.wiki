@@ -22,5 +22,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.element.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+      'pDim', '', 'pHier', '', 'pEle', '',
+      'pEleType', '', 'pInsertionPoint', '',
+      'pDelim', '&'
+  );
 ```
