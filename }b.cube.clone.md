@@ -46,5 +46,12 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.clone', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcCube' ,'', 'pTgtCube', '',
+    	'pIncludeRules', 1, 'pIncludeData', 0,
+    	'pFilter', '',
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+',
+    	'pSuppressRules', 1, 'pTemp', 1, 'pCubeLogging', 0
+    );
 ```
