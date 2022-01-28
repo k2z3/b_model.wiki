@@ -28,5 +28,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.dim.attr.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pAttr', '', 'pDelim', '&', 'pCtrlObj', 0
+	);
 ```
