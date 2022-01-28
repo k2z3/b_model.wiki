@@ -58,5 +58,12 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.import', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pSrcDir', '', 'pSrcFile', '',
+    	'pDim', '', 'pSrcEle', '', 'pTgtEle', '',
+    	'pTitleRows', 1, 'pDelim', ',', 'pQuote', '"',
+    	'pCumulate', 0, 'pCubeLogging', 0, 'pSandbox', pSandbox, 'pZeroFilter', 0, 
+    	'pMappingToNewDims','', 'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+'
+    );
 ```
