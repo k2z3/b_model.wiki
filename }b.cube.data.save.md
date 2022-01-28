@@ -20,5 +20,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.save', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pCube', '', 'pDelim', '&'
+    );
 ```
