@@ -48,5 +48,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.create.fromrollup.aliasswap', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pSrcHier', '', 'pConsol', '',
+    	'pTgtDim', '', 'pTgtHier', '',
+    	'pAttr', 1, 'pUnwind', 2, 'pRemove', 0,
+    	'pAliasSwap', ''
+	);
 ```
