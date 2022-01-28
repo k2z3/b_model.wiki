@@ -28,5 +28,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.dim.clone', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pTgtDim', '', 'pHier', '*',
+    	'pAttr', 0, 'pUnwind', 0, 'pDelim', '&'
+	);
 ```
