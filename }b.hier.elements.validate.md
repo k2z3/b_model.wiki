@@ -27,5 +27,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.elements.validate', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '*', 
+    	'pFirst', 1, 'pDelim', '&'
+	);
 ```
