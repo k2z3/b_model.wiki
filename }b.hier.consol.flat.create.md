@@ -31,5 +31,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.consol.flat.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '',
+    	'pSrcConsol', '', 'pTgtConsol', '', 'pWeight', 1
+	);
 ```
