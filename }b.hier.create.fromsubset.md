@@ -41,5 +41,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.create.fromsubset', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pSrcHier', '', 'pSubset', '',
+    	'pTgtDim', '', 'pTgtHier', '',
+    	'pAttr', 1, 'pUnwind', 0, 'pFlat', 0
+	);
 ```
