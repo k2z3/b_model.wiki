@@ -27,5 +27,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.view.publish', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pView', '',
+    	'pSubPublish', 1, 'pOverwrite', 0
+	);
 ```
