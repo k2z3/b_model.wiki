@@ -32,5 +32,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.chore.execution.check', 'pLogOutput', pLogOutput,
+        'pStrictErrorHandling', pStrictErrorHandling,
+        'pMonthDays', '', 
+        'pWeekDays', '',
+        'pDelim', '&',
+        'pStartTime', 0, 'pEndTime', 24
+    );
 ```
