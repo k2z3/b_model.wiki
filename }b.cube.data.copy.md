@@ -58,5 +58,14 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.copy', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pSrcView', '', 'pTgtView', '', 'pFilter', '',
+    	'pFilterParallel', '', 'pParallelThreads', 0,
+    	'pEleMapping', '', 'pMappingDelim', '->',
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+',
+    	'pFactor', 1, 'pSuppressConsol', 1, 'pSuppressConsolStrings', 0, 'pSuppressRules', 1, 'pSuppressZero', 1, 'pCumulate', 0,
+    	'pZeroTarget', 1, 'pZeroSource', 0,
+    	'pTemp', 1, 'pCubeLogging', 0, 'pSandbox', '', 'pFile', 0, 'pSubN', 0
+    );
 ```
