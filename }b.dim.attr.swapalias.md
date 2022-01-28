@@ -23,5 +23,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.dim.attr.swapalias', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pAlias', ''
+	);
 ```
