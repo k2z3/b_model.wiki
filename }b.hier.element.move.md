@@ -23,5 +23,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.element.move', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pEle', '',
+    	'pTgtConsol', '', 'pMode', 'Add', 'pWeight', 1
+	);
 ```
