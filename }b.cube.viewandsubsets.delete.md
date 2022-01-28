@@ -33,5 +33,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.viewandsubsets.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pCube', '', 'pView', '', 'pSub', '', 'pMode', 1
+	);
 ```
