@@ -23,5 +23,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.emptyconsols.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pHier', ''
+	);
 ```
