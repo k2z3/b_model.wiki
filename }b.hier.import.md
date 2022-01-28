@@ -40,5 +40,11 @@
 
 ## Сниппет
 ```
-
+ExecuteProcess( '}b.hier.import', 'pLogOutput', pLogOutput
+    , 'pStrictErrorHandling', pStrictErrorHandling
+    , 'pDim', '', 'pHier', ''
+    , 'pSrcDir', '', 'pSrcFile', ''
+    , 'pDelim', ',', 'pQuote', '"'
+    , 'pLegacy', 0, 'pUnwind' , 1, 'pConsol', '*'
+);
 ```
