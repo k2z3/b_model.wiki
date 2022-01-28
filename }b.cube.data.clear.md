@@ -48,5 +48,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.clear', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pView', '', 'pFilter', '',
+    	'pFilterParallel', '', 'pParallelThreads', 0,
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+', 'pSuppressConsolStrings', 0, 
+    	'pCubeLogging', 0, 'pTemp', 1, 'pSandbox', pSandbox, 'pSubN', 0
+	);
 ```
