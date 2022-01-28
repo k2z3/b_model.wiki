@@ -25,5 +25,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pHier', '', 'pDelim', '&'
+	);
 ```
