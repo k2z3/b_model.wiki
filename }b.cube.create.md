@@ -27,5 +27,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pDims', '',
+    	'pRecreate', 0, 'pDelim', '&'
+	);
 ```
