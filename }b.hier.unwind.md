@@ -33,5 +33,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.unwind', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pConsol', '*',
+    	'pRecursive', 0, 'pDelim', '&'
+	);
 ```
