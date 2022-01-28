@@ -24,5 +24,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.dim.attr.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pAttr', '',
+    	'pPrevAttr', '', 'pAttrType', '',
+    	'pDelim', '&'
+	);
 ```
