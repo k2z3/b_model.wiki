@@ -22,5 +22,7 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.leaves.sync', 'pLogOutput', pLogOutput, 'pStrictErrorHandling', pStrictErrorHandling,
+	    'pDim', '', 'pHier', '', 'pDelim', '&', 'pReverse', 0
+	);
 ```
