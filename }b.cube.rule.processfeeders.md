@@ -19,7 +19,8 @@
 Процесс не имеет никаких зависимостей.
 
 ## Сниппет
-```    ExecuteProcess( '}b.cube.rule.processfeeders', 'pLogOutput', pLogOutput,
+```
+    ExecuteProcess( '}b.cube.rule.processfeeders', 'pLogOutput', pLogOutput,
       'pStrictErrorHandling', pStrictErrorHandling,
 	    'pCube', '', 'pDelim', '&'
     );
