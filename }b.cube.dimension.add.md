@@ -42,5 +42,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.dimension.add', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pDim', '', 'pDimIndex', 1,
+    	'pIncludeData', 0, 'pEle', '', 'pIncludeRules', 2,
+    	'pCtrlObj', 0, 'pTemp', 1
+	);
 ```
