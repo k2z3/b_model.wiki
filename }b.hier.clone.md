@@ -31,5 +31,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.clone', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pSrcHier', '',
+    	'pTgtDim', '', 'pTgtHier', '',
+    	'pAttr', 0, 'pUnwind', 0
+	);
 ```
