@@ -70,5 +70,15 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.copy.intercube', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcCube', '', 'pFilter', '',
+    	'pFilterParallel', '', 'pParallelThreads', 0,
+    	'pTgtCube', '', 'pMappingToNewDims', '',
+    	'pSuppressConsol', 1, 'pSuppressConsolStrings', 0, 'pSuppressRules', 1, 'pSuppressZero', 1, 
+    	'pZeroTarget', 1, 'pZeroSource', 0,
+    	'pFactor', 1,
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+',
+    	'pTemp', 1, 'pCubeLogging', 0, 'pSandbox', pSandbox, 'pSubN', 0
+	);
 ```
