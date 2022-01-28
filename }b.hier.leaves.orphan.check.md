@@ -26,5 +26,12 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.leaves.orphan.check', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '*',
+    	'pTgtSubLeaves', 'Bedrock - Orphan Elements - Leaves',
+    	'pIncludeNoParentElems', 0,
+    	'pTgtSubNoParents', 'Bedrock - No Parents',
+    	'pDelim', '&' 
+	);
 ```
