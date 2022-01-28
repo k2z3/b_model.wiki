@@ -43,5 +43,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.create.fromrollup', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pSrcDim', '', 'pSrcHier', '', 'pConsol', '',
+    	'pTgtDim', '', 'pTgtHier', '',
+    	'pAttr', 1, 'pUnwind', 2, 'pRemove', 0
+	);
 ```
