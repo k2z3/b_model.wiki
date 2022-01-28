@@ -57,5 +57,14 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.data.export', 'pLogoutput', pLogoutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pView', '', 'pFilter', '',
+    	'pFilterParallel', '', 'pParallelThreads', 0,
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+',
+    	'pSuppressZero', 1, 'pSuppressConsol', 1, 'pSuppressRules', 1, 'pSuppressConsolStrings', 1,
+    	'pZeroSource', 0, 'pCubeLogging', 0, 'pTemp', 1,
+    	'pFilePath', '', 'pFileName', '',
+    	'pDelim', ',', 'pQuote', '"', 'pTitleRecord', 1, 'pSandbox', pSandbox, 'pSubN', pSubN
+	);
 ```
