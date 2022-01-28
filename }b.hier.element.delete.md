@@ -18,5 +18,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.element.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pHier', '', 'pEle', '',
+    	'pDelim', '&'
+	);
 ```
