@@ -25,5 +25,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.create.fromattribute', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pSrcHier', '', 'pTgtHier', '', 'pAttr', '',
+    	'pTopNode', 'Total <pAttr>', 'pPrefix', '', 'pSuffix', '',
+    	'pSkipBlank', 0, 'pUnallocated', 'Undefined <pAttr>'
+	);
 ```
