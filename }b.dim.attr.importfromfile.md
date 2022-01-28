@@ -25,5 +25,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.dim.attr.importfromfile', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pDim', '', 'pSrcDir', '', 'pSrcFile', '',
+    	'pTitleRows', 1, 'pDelim', ',', 'pQuote', '"'
+	);
 ```
