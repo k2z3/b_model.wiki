@@ -24,5 +24,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.view.create.bymdx', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pView', '',
+    	'pMDXExpr', '',
+    	'pTemp', 1
+	);
 ```
