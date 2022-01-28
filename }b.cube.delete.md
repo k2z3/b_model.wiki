@@ -22,5 +22,9 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pDelim', '&',
+    	'pCtrlObj', 0
+	);
 ```
