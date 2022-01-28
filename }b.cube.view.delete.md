@@ -47,5 +47,8 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.view.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+	    'pCube', '', 'pView', '', 'pDelim', '&'
+	);
 ```
