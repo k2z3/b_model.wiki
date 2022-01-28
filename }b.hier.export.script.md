@@ -40,5 +40,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.hier.export.script', 'pLogOutput', pLogOutput,
+         'pStrictErrorHandling', pStrictErrorHandling,
+         'pDim', '', 'pEle', '', 'pDelim', '&', 
+         'pTgtDir', '', 'pTitleRecord', 1,
+         'pDimInfo', 1, 'pAttr', 1, 'pAttrVal', 1, 'pSub', 0
+    );
 ```
