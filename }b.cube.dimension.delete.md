@@ -40,5 +40,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.dimension.delete', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pDim', '',
+    	'pIncludeData', 1, 'pIncludeRules', 2,
+    	'pCtrlObj', 0, 'pTemp', 1
+	);
 ```
