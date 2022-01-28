@@ -29,5 +29,11 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.viewandsubsets.create', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pView', '', 'pSub', '', 
+    	'pDim', '*', 'pDelim', '&',
+    	'pSuppressZero', 1, 'pSuppressConsol', 1, 'pSuppressRules', 1,
+    	'pTemp', 1, 'pSubN', 0
+	);
 ```
