@@ -28,5 +28,10 @@
 
 ## Сниппет
 ```
-
+    ExecuteProcess( '}b.cube.rule.manage', 'pLogOutput', pLogOutput,
+      'pStrictErrorHandling', pStrictErrorHandling,
+    	'pCube', '', 'pMode', '',
+    	'pFileName', '', 'pDelim','&', 
+    	'pPath', ''
+	);
 ```
