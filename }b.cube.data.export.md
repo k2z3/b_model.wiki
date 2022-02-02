@@ -68,8 +68,3 @@
     	'pDelim', ',', 'pQuote', '"', 'pTitleRecord', 1, 'pSandbox', pSandbox, 'pSubN', pSubN
 	);
 ```
-
-## Пример вызова
-```
-
-```

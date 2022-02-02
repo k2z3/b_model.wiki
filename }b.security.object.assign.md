@@ -38,8 +38,3 @@
     	'pSecurityLevel', '', 'pSecurityRefresh', 'No', 'pDelim', '&'
 	);
 ```
-
-## Пример вызова
-```
-
-```

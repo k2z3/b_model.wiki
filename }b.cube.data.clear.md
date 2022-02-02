@@ -56,8 +56,3 @@
     	'pCubeLogging', 0, 'pTemp', 1, 'pSandbox', pSandbox, 'pSubN', 0
 	);
 ```
-
-## Пример вызова
-```
-
-```

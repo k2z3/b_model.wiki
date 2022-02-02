@@ -37,8 +37,3 @@
     	'pDelim','&', 'pAddOrRemove', 'Add', 'pSecurityRefresh', 'Yes'
 	);
 ```
-
-## Пример вызова
-```
-
-```

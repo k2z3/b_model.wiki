@@ -23,8 +23,3 @@
     	'pConvertToStatic', 1, 'pAlias', '', 'pTemp', 1
 	);
 ```
-
-## Пример вызова
-```
-
-```

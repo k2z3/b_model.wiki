@@ -17,6 +17,7 @@
       'pStrictErrorHandling', pStrictErrorHandling,
     	'pLevel', '', 'pMessage', ''
     );
+<<<<<<< HEAD
 ```
 
 ## Пример вызова
@@ -39,3 +40,6 @@ pMessage = 'test message' ;
 =======
 ```
 >>>>>>> parent of cfe84ff (Update)
+=======
+```
+>>>>>>> parent of 52124c3 (Update)

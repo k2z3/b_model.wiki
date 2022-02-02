@@ -31,8 +31,3 @@
     	'pLogDays', 7, 'pErrorDays', 21, 'pBedrockDays', 7, 'pCSVDays', 7
     );
 ```
-
-## Пример вызова
-```
-
-```
