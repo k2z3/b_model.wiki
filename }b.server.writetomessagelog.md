@@ -25,6 +25,7 @@ pLogOutput = 0 ;
 pStrictErrorHandling = 0 ; 
 pMessage = 'test message' ; 
 
+<<<<<<< HEAD
     ExecuteProcess( '}b.server.writetomessagelog', 'pLogOutput', pLogOutput,
       'pStrictErrorHandling', pStrictErrorHandling,
     	'pLevel', 'ERROR', 'pMessage', pMessage
@@ -35,3 +36,6 @@ pMessage = 'test message' ;
 * Процесс выводит в лог дополнительную строку "}b.server.writetomessagelog завершился успешно"... что конечно не очень приятно. Если нужна просто строка в логе, то наверное лучше воспользоваться Logoutput ( 'ERROR' , pMessage ) .
 
 ![alt](}b.server.writetomessagelog.PNG)
+=======
+```
+>>>>>>> parent of cfe84ff (Update)
