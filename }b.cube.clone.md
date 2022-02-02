@@ -55,3 +55,8 @@
     	'pSuppressRules', 1, 'pTemp', 1, 'pCubeLogging', 0
     );
 ```
+
+## Пример вызова
+```
+
+```

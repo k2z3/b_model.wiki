@@ -48,3 +48,8 @@ ExecuteProcess( '}b.hier.import', 'pLogOutput', pLogOutput
     , 'pLegacy', 0, 'pUnwind' , 1, 'pConsol', '*'
 );
 ```
+
+## Пример вызова
+```
+
+```

@@ -67,3 +67,8 @@
     	'pMappingToNewDims','', 'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+'
     );
 ```
+
+## Пример вызова
+```
+
+```

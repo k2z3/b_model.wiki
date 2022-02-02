@@ -37,3 +37,8 @@
     	'pSrcConsol', '', 'pTgtConsol', '', 'pWeight', 1
 	);
 ```
+
+## Пример вызова
+```
+
+```

@@ -32,3 +32,8 @@
     	'pSkipBlank', 0, 'pUnallocated', 'Undefined <pAttr>'
 	);
 ```
+
+## Пример вызова
+```
+
+```

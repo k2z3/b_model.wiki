@@ -19,3 +19,8 @@
 ```
     ExecuteProcess( '}b.server.savedataall', 'pLogOutput', pLogOutput, 'pStrictErrorHandling', pStrictErrorHandling );
 ```
+
+## Пример вызова
+```
+
+```
