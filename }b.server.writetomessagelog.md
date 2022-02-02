@@ -21,17 +21,12 @@
 
 ## Пример вызова
 ```
-pLogOutput = 0 ; 
-pStrictErrorHandling = 0 ; 
-pMessage = 'test message' ; 
-
-    ExecuteProcess( '}b.server.writetomessagelog', 'pLogOutput', pLogOutput,
-      'pStrictErrorHandling', pStrictErrorHandling,
-    	'pLevel', 'ERROR', 'pMessage', pMessage
+    ExecuteProcess( '}b.server.writetomessagelog', 
+    	'pLevel', 'ERROR', 'pMessage', 'test message'
     );
 ```
 
 ## Замечания
-* Процесс выводит в лог дополнительную строку "}b.server.writetomessagelog завершился успешно"... что конечно не очень приятно. Если нужна просто строка в логе, то наверное лучше воспользоваться Logoutput ( 'ERROR' , pMessage ) .
+* По сути тот же LogOutput...
 
 ![scr](scr/}b.server.writetomessagelog.PNG)
