@@ -19,3 +19,6 @@
 ```
     ExecuteProcess( '}b.server.savedataall', 'pLogOutput', pLogOutput, 'pStrictErrorHandling', pStrictErrorHandling );
 ```
+
+## Замечание
+* SaveDataAll, плюс удобный подсчет времени выполнения всего сохранения.
