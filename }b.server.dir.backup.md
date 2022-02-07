@@ -28,3 +28,13 @@
     	'pSrcDir', '.', 'pTgtDir', '','pExcludeFilter', '.cub & .dim', 'pDelim', '&', 'pSubDirCopy ', 1, 'pRobocopy ', 1
     );
 ```
+
+## Пример вызова
+```
+    ExecuteProcess( '}b.server.dir.backup', 
+    	'pSrcDir', '.', 'pTgtDir', 'C:\IBM\tm1models\b_model\data1','pExcludeFilter', '.log & .csv & .txt & .bat & .feeders', 'pDelim', '&', 'pSubDirCopy ', 1, 'pRobocopy ', 0
+    );
+```
+
+## Замечания
+* Удобный способ копирования data директории
