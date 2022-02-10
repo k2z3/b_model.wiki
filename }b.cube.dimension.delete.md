@@ -47,3 +47,13 @@
     	'pCtrlObj', 0, 'pTemp', 1
 	);
 ```
+
+## Пример
+* Удалить ненужное измерение из куба (с сохранением данных и правил)
+```
+    ExecuteProcess( '}b.cube.dimension.delete', 
+    	'pCube', 'Cube1', 'pDim', 'Version',
+    	'pIncludeData', 1, 'pIncludeRules', 2,
+    	'pCtrlObj', 1, 'pTemp', 1
+	);
+```
