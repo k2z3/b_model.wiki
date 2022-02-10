@@ -35,3 +35,22 @@
     	'pPath', ''
 	);
 ```
+
+## Пример вызова
+* Открепить правило от куба, записав его в папку TargetDir
+```
+    ExecuteProcess( '}b.cube.rule.manage',
+    	'pCube', 'Cube1', 'pMode', 'Unload',
+    	'pPath', 'C:\Targetdir'
+	);
+```
+* Прикрепить обратно правило к кубу, с названием Cube1.txt из папки TargetDir
+```
+    ExecuteProcess( '}b.cube.rule.manage',
+    	'pCube', 'Cube1', 'pMode', 'Load',
+    	'pPath', 'C:\Targetdir'
+	);
+```
+
+## Замечания
+* Удобно для больших кубов при копировании
