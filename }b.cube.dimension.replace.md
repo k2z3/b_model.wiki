@@ -50,3 +50,14 @@
     	'pCtrlObj', 0, 'pTemp', 1
 	);
 ```
+
+## Пример
+* Замена измерения Version на измерение Scenario, с перезаписью всех данных на элемент 'F' и сохранением правил.
+```
+    ExecuteProcess( '}b.cube.dimension.replace',
+    	'pCube', 'Cube1', 'pSrcDim', 'Version', 'pTgtDim', 'Scenario',
+    	'pIncludeData', 1, 'pEle', 'F',
+    	'pIncludeRules', 2,
+    	'pCtrlObj', 1, 'pTemp', 1
+	);
+```
