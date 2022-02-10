@@ -37,7 +37,23 @@
 
 ## Пример вызова
 ```
+    ExecuteProcess( '}b.hier.sub.exporttofile', 
+    	'pDim', 'Version', 'pSub' , 'All' , 
+    	'pTgtDir', 'C:\Targetdir' 	
+	);
 ```
+
+## Пример результата
+```
+*Version.All.Export.csv*
+"Export from dimension: Version,Hierarchy:Version,Subset:All, Total elements: 6. On 2022-02-10 at 09:51"
+"Subix","Element","Alias: (no alias)","Dimix","El Type","Level","Num Children","Parent 1","Weight 1","Parent 2","Weight 2","Parent 3","Weight 3","Parent 4","Weight 4","Parent 5","Weight 5"
+"1","0","","1","C","1","5","","0","","0","","0","","0","","0"
+"2","1","","2","N","0","0","0","1","","0","","0","","0","","0"
+"3","5","","3","N","0","0","0","1","","0","","0","","0","","0"
+"4","2","","4","N","0","0","0","1","","0","","0","","0","","0"
+"5","3","","5","N","0","0","0","1","","0","","0","","0","","0"
+"6","4","","6","N","0","0","0","1","","0","","0","","0","","0"```
 
 ## Замечания
 *
