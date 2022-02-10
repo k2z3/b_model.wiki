@@ -49,3 +49,12 @@
     	'pCtrlObj', 0, 'pTemp', 1
 	);
 ```
+
+## Пример добавления измерения Version на первое место в кубе (с записью старых значений на элемент Version '1', и сохранением правил).
+```
+    ExecuteProcess( '}b.cube.dimension.add', 
+    	'pCube', 'Cube1', 'pDim', 'Version', 'pDimIndex', 1,
+    	'pIncludeData', 1, 'pEle', '1', 'pIncludeRules', 2,
+    	'pCtrlObj', 1, 'pTemp', 1
+	);
+```
