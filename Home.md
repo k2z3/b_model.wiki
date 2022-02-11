@@ -94,4 +94,4 @@
 [`}b.server.wait`](}b.server.wait)  
 [`}b.server.writetomessagelog`](}b.server.writetomessagelog)  
 # Без категории
-:point_right:[`}b.process.template`](}b.process.template)  
+[`}b.process.template`](}b.process.template)  
