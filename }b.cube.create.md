@@ -33,3 +33,11 @@
     	'pRecreate', 0, 'pDelim', '&'
 	);
 ```
+
+## Пример
+```
+    ExecuteProcess( '}b.cube.create', 
+    	'pCube', 'Cube4', 'pDims', 'dim01 & dim02 & dim03',
+    	'pRecreate', 0, 'pDelim', '&'
+	);
+```
