@@ -82,3 +82,17 @@
     	'pTemp', 1, 'pCubeLogging', 0, 'pSandbox', pSandbox, 'pSubN', 0
 	);
 ```
+
+## Пример
+* Копирование напрямую из куба в куб (pFile= 0), или через промежуточный csv файл, (pFile= 1)
+```
+    ExecuteProcess( '}b.cube.data.copy.intercube', 
+    	'pSrcCube', 'Cube1', 'pFilter', '',
+    	'pTgtCube', 'Cube2', 'pMappingToNewDims', 'dim03 | 5',
+    	'pSuppressConsol', 1, 'pSuppressConsolStrings', 0, 'pSuppressRules', 1, 'pSuppressZero', 1, 
+    	'pZeroTarget', 1, 'pZeroSource', 0,
+    	'pFile', 0, 'pCubeLogging' , 0 , 
+    	'pDimDelim', '&', 'pEleStartDelim', '|', 'pEleDelim', '+',
+    	'pTemp', 1
+	);
+```
