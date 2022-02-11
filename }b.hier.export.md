@@ -46,3 +46,29 @@
     	'pLegacy', 0
 	);
 ```
+
+## Пример
+* Пример вызова 
+```
+    ExecuteProcess( '}b.hier.export', 
+    	'pDim', 'dim01', 'pHier', '',
+    	'pTgtDir', 'C:\Targetdir', 'pTgtFile', '',
+    	'pTitleRecord', 1
+	);
+```
+* Пример вывода csv
+```
+"Export from dimension Hierarchy: dim01:dim01, all elements in index order. Total elements=4. On 2022-02-11 at 12:10"
+"dim01","dim01"
+"Sort parameters :","","","",""
+"Reserved"
+"Line_Type","Element","Value_1","Value_2","Value_3"
+"E","0","Type-C","Index-1"
+"E","1","Type-N","Index-2"
+"P","1","Parent-0","Type-C","Weight-1"
+"E","2","Type-C","Index-3"
+"E","3","Type-N","Index-4"
+"P","3","Parent-2","Type-C","Weight-1"
+```
+
+
