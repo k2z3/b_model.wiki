@@ -4,10 +4,10 @@
 2. Вытянуть куб
 3. Вытянуть измерение
 ### Параметры
--pSubj
--pPathFrom
--pPathTo
--pMode
+- pSubj
+- pPathFrom
+- pPathTo
+- pMode
 
 ### Листинг (Linux)
 ```
