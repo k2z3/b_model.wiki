@@ -1,5 +1,3 @@
-# Блоки
-[`}b.block.import.main`](}b.block.import.main)  
 # Работы
 [`}b.chore.execution.check`](}b.chore.execution.check)  
 # Измерения
@@ -95,5 +93,7 @@
 [`}b.server.util.string.validate`](}b.server.util.string.validate)  
 [`}b.server.wait`](}b.server.wait)  
 [`}b.server.writetomessagelog`](}b.server.writetomessagelog)  
+# Блоки
+:point_right:[`}b.block.import.main`](}b.block.import.main)  
 # Без категории
 [`}b.process.template`](}b.process.template)  
