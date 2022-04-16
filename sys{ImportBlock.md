@@ -22,9 +22,9 @@ DatasourceType = 'CHARACTERDELIMITED' ;
 
 IF ( pMode @= '0' ) ; 
 
-ExecuteCommand ( 'cp  /data/tm1models/SlavNeft/data/' | pSubj | '.pro /data/tm1models/temp/hlkz_block/' , 1 ) ; 
-DatasourceNameForServer = '/data/tm1models/SlavNeft/data/' | pSubj | '.pro' ;
-DatasourceNameForClient = '/data/tm1models/SlavNeft/data/' | pSubj | '.pro' ;  
+ExecuteCommand ( 'cp  /data/tm1models/data/' | pSubj | '.pro /data/tm1models/temp/hlkz_block/' , 1 ) ; 
+DatasourceNameForServer = '/data/tm1models/data/' | pSubj | '.pro' ;
+DatasourceNameForClient = '/data/tm1models/data/' | pSubj | '.pro' ;  
 
 ENDIF ; 
 
@@ -110,15 +110,15 @@ vsStr = SUBST ( vsOstatok , 1 , vnPointer - 1 ) ;
 vsOstatok = SUBST ( vsOstatok , vnPointer + 1 , 9999 ) ; 
 
 IF ( DimensionElementExists ( '}Dimensions' , vsStr ) = 1 ) ; 
- ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '2' , 'pPathFrom' , '/data/tm1models/SlavNeft/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
+ ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '2' , 'pPathFrom' , '/data/tm1models/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
  Textoutput ( '/data/tm1models/temp/0.txt' , v1 , numbertostring ( nrec ) , vsStr ) ; 
 ENDIF ; 
 IF ( DimensionElementExists ( '}Cubes' , vsStr) = 1 ) ; 
- ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '3' , 'pPathFrom' , '/data/tm1models/SlavNeft/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
+ ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '3' , 'pPathFrom' , '/data/tm1models/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
  Textoutput ( '/data/tm1models/temp/0.txt' , v1 , numbertostring ( nrec ) ,  vsStr ) ; 
 ENDIF ; 
 IF ( DimensionElementExists ( '}Processes' , vsStr) = 1 ) ; 
- ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '0' , 'pPathFrom' , '/data/tm1models/SlavNeft/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
+ ExecuteProcess ( 'sys{ImportBlock' , 'pSubj' , vsStr , 'pMode' , '0' , 'pPathFrom' , '/data/tm1models/data/', 'pPathTo' , '/data/tm1models/temp/hlkz_block/' ) ; 
  Textoutput ( '/data/tm1models/temp/0.txt' , v1 , numbertostring ( nrec ) ,  vsStr ) ; 
 ENDIF ; 
 # есть слово конец
