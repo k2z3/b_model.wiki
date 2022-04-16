@@ -94,6 +94,8 @@
 [`}b.server.wait`](}b.server.wait)  
 [`}b.server.writetomessagelog`](}b.server.writetomessagelog)  
 # Блоки
-:point_right:[`}b.block.import.main`](}b.block.import.main)  
+:point_right:[`}b.block.import.main`](}b.block.import.main)
+:point_right:[`sys{ImportBlock`](sys{ImportBlock)
+
 # Без категории
 [`}b.process.template`](}b.process.template)  
